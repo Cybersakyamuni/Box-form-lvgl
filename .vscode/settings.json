@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "time.h": "c",
+        "lvgl.h": "c",
+        "lv_test.h": "c",
+        "dirent.h": "c",
+        "stdio.h": "c",
+        "cstdint": "c",
+        "ui.h": "c",
+        "mplayer.h": "c",
+        "lv_fs.h": "c",
+        "lv_fsdrv.h": "c"
+    }
+}

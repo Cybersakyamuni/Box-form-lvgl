@@ -1,0 +1,22 @@
+lv_drivers/CMakeFiles/lv_drivers.dir/sdl/sdl_gpu.c.o: \
+ /home/ding/lv_port_linux/lv_drivers/sdl/sdl_gpu.c \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/stdc-predef.h \
+ /home/ding/lv_port_linux/lv_drivers/sdl/sdl_gpu.h \
+ /home/ding/lv_port_linux/./lv_drv_conf.h \
+ /home/ding/lv_port_linux/./lv_conf.h \
+ /opt/aarch64-rk3568-linux-gnu/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include/stdint.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/stdint.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/libc-header-start.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/features.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/sys/cdefs.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/wordsize.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/long-double.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/gnu/stubs.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/gnu/stubs-lp64.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/timesize.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/typesizes.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/time64.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/wchar.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/stdint-intn.h \
+ /opt/aarch64-rk3568-linux-gnu/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/stdint-uintn.h

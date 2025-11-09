@@ -1,0 +1,2 @@
+/opt/aarch64-rk3568-linux-gnu/bin/aarch64-linux-ar qc liblvgl_usr.a CMakeFiles/lvgl_usr.dir/lv_test.c.o CMakeFiles/lvgl_usr.dir/mplayer.c.o
+/opt/aarch64-rk3568-linux-gnu/bin/aarch64-linux-ranlib liblvgl_usr.a
